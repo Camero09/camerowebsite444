@@ -1,0 +1,350 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Explorar — CAMERO</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="806794bd0164d580===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#004AC6',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#2563EB',
+        'on-primary-container': '#EEEFFF',
+        'secondary': '#712AE2',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#8A4CFC',
+        'on-secondary-container': '#FFFBFF',
+        'tertiary': '#943700',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#BC4800',
+        'on-tertiary-container': '#FFEDE6',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-dim': '#CBDBF5',
+        'surface-bright': '#F8F9FF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'surface-container-highest': '#D3E4FE',
+        'on-surface': '#0B1C30',
+        'surface-variant': '#DFE1F4',
+        'on-surface-variant': '#434655',
+        'outline': '#737686',
+        'outline-variant': '#C3C6D7',
+        'inverse-surface': '#213145',
+        'inverse-on-surface': '#EAF1FF',
+        'inverse-primary': '#B4C5FF',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col md:flex-row">
+
+    <!-- Barra lateral izquierda -->
+    <aside class="hidden md:flex md:w-64 flex-col justify-between min-h-screen bg-surface-container-lowest border-r border-outline-variant/40 px-gutter-md py-gutter-lg sticky top-0 self-start shrink-0">
+      <div class="flex flex-col gap-gutter-xl">
+        <a href="../inicio/Inicio.html" class="flex items-center gap-3 px-2">
+          <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center shadow-sm shrink-0">
+            <svg class="w-6 h-6 text-on-primary" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="3" y="6" width="22" height="16" rx="5" stroke="currentColor" stroke-width="2.2"></rect>
+              <circle cx="14" cy="14" r="4.5" stroke="currentColor" stroke-width="2.2"></circle>
+              <circle cx="20.5" cy="10" r="1.5" fill="currentColor"></circle>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-on-surface leading-none">CAMERO</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">Conecta. Comparte.</span>
+          </div>
+        </a>
+
+        <nav aria-label="Navegación principal" class="flex flex-col gap-1.5">
+          <a href="../inicio/Inicio.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Inicio</span>
+          </a>
+          <a href="../explorar/Explorar.html" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md bg-surface-container-low text-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">explore</span>
+            <span data-design-text-token="label-lg">Explorar</span>
+          </a>
+          <a href="../crear-publicacion/CrearPublicacion.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">add_box</span>
+            <span data-design-text-token="label-lg">Crear publicación</span>
+          </a>
+          <a href="../perfil/Perfil.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">Mi perfil</span>
+          </a>
+          <a href="../configuracion/Configuracion.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Configuración</span>
+          </a>
+        </nav>
+      </div>
+
+      <a href="../perfil/Perfil.html" class="flex items-center gap-3 p-2.5 rounded-lg hover:bg-surface-container-low transition-colors duration-state-change">
+        <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-secondary/30 shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVdly-BMtenXNJNV0bWlxqr93TW69Ew9H_gsc4In41e8c09w6jD2CsgR9tKm0bU6cPKSypBUo9yP59FCXAhD4I986leGz4XkRMpCwKRgtAmUmXmKCCOZWMacbiLFa_vrsKF2v7QkOUWtR_lgldgSM7iA8GRzybh5aAbUOjOl3gmzUwt--C50j74GegSdv7KVyizphaxKxcMMkBCdSxQMPADDETRVkL7Rjd1X2ylIEdgb6DznbU" alt="Sofía Mendoza" class="w-full h-full object-cover" data-stitch-original-src="e9961dbf20b84afe===../../images/avatar_sofia.jpg">
+        </div>
+        <div class="min-w-0">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Sofía Mendoza</p>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant truncate">@sofiamendoza</p>
+        </div>
+      </a>
+    </aside>
+
+    <!-- Contenedor principal -->
+    <div class="flex-1 flex flex-col min-w-0 pb-20 md:pb-0">
+      <header class="sticky top-0 z-20 bg-surface-container-lowest border-b border-outline-variant/40 px-gutter-md sm:px-gutter-lg py-3 flex items-center justify-between gap-4">
+        <a href="../inicio/Inicio.html" class="md:hidden flex items-center gap-2 shrink-0">
+          <div class="w-8 h-8 rounded-md bg-primary flex items-center justify-center">
+            <svg class="w-5 h-5 text-on-primary" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="3" y="6" width="22" height="16" rx="5" stroke="currentColor" stroke-width="2.2"></rect>
+              <circle cx="14" cy="14" r="4.5" stroke="currentColor" stroke-width="2.2"></circle>
+            </svg>
+          </div>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-on-surface">CAMERO</span>
+        </a>
+
+        <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="flex-1 max-w-md">
+          <span data-design-text-token="label-md" class="sr-only font-label text-label-md">Buscar en Explorar</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Explorar tendencias, fotografía, diseño..." class="w-full rounded-full border border-outline-variant bg-surface-container-low pl-10 pr-4 py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:bg-surface-container-lowest focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors duration-state-change">
+          </div>
+        </label>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="../crear-publicacion/CrearPublicacion.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-md shadow-sm hover:bg-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Nueva publicación</span>
+          </a>
+        </div>
+      </header>
+
+      <main class="flex-1 w-full max-w-5xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+        <!-- Título y filtros -->
+        <section class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-on-surface">Explorar</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Publicaciones populares y colecciones visuales de la comunidad.</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Categorías de Explorar">
+            <button type="button" class="filter-chip px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change" data-cat="todo">Todo</button>
+            <button type="button" class="filter-chip px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change" data-cat="fotografia">Fotografía</button>
+            <button type="button" class="filter-chip px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change" data-cat="arquitectura">Arquitectura</button>
+            <button type="button" class="filter-chip px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change" data-cat="viajes">Viajes</button>
+          </div>
+        </section>
+
+        <!-- Cuadrícula de fotografías populares -->
+        <section aria-label="Publicaciones populares" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-gutter-md">
+
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-category="viajes" class="explore-item group rounded-lg bg-surface-container-lowest border border-outline-variant/40 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-state-change">
+            <div class="relative aspect-square bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBj15rgPocUFqrdL0Ana59r9yY2iTxhla19JQtBlVB4kl-m3NO56QSiqrMroyFdoJNFU8khIyBFatZ26WdjgwmxgRZITDm_ipJZ1L3NLul-A5ARivL-RMs9bEYJp6vGsnSjkrjJz5YMiahMGd4ZPkx3YbNvg-SEahtNgMb1bYi0QqWBafby78qd7MEjAVblbwzHn0yLltGdX-FfIgFPY6acSU3B8haAuqS4W9mR_PdPV8VWnfJLnw" alt="Acantilados mediterráneos sobre mar azul" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="fbfcd815cb99996f===../../images/explore_costa.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-secondary text-on-secondary font-label text-label-md shadow-sm">Popular</span>
+            </div>
+            <div class="p-3.5 flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Costa del Mediterráneo</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">@diegonavarro</p>
+              </div>
+              <div class="flex items-center gap-1 text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">1,420</span>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-category="fotografia" class="explore-item group rounded-lg bg-surface-container-lowest border border-outline-variant/40 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-state-change">
+            <div class="relative aspect-square bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAChtfejPJW9F0-JL5e-Bm_RVmS3lZphtxiC4au_IKJE2xNdbo-9vR1qGpsBXNRr2bxErmiMaRXrmBRiOxPeRJzKGjnOTTqbBu01cSe6CW9fUEYRox-J9BMKTneFe7m6_2mtA6uqIyUyYlCwI5Ap-eqg_zcBxg2yTSslXXBpQpN_ZviwTOTv-awoWDMH8YfrYNrVz0JBYNhNCsZIohZJObQ58QA3U0QnHOYp8nSZ873dnQL___H0wXjtzY" alt="Jarrones de cerámica artesanal blanca y cobalto" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="bdc256ab63950a2f===../../images/explore_ceramica.jpg">
+            </div>
+            <div class="p-3.5 flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Cerámica en azul cobalto</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">@elenamorales</p>
+              </div>
+              <div class="flex items-center gap-1 text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">986</span>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-category="fotografia" class="explore-item group rounded-lg bg-surface-container-lowest border border-outline-variant/40 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-state-change">
+            <div class="relative aspect-square bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrATBW0QPzXxXDITOpeCllz-Mk8xcITurWNAmtfyYy6p9iRaYJrV2_AyCcK5NtoBiVa0zLILeG7JRfvrUYxeb_5COLk2dzVcBNODk_Gta6Ibib-X7DeDA11-ZrkP0X2AU1jJ0ml_asatBy5P-xLKrQngMqPH8EH84cuT3l21fl8n4umhjBQ7Za4AE87wUIKebK6eVUoAghjAcSLH6xRp5vv_ON2zGVebReExY9ZNvxsmO2BY55kZ" alt="Calle urbana al anochecer con reflejos azul eléctrico y violeta" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="e7a81af4a07c7d31===../../images/explore_noche.jpg">
+              <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-surface-container-lowest text-primary border border-primary/20 font-label text-label-md shadow-sm">Tendencia</span>
+            </div>
+            <div class="p-3.5 flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Reflejos de medianoche</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">@mateovance</p>
+              </div>
+              <div class="flex items-center gap-1 text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">2,105</span>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-category="fotografia" class="explore-item group rounded-lg bg-surface-container-lowest border border-outline-variant/40 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-state-change">
+            <div class="relative aspect-square bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBHaSD5ShvucCmUit2DjnJEVcrX7VFIJR5zcxzsMR2qYyKyErrPbX7C5XMF_Bu76JmTlQIR_DZxJGIiBfemAHYet0L2QFkrOezqpulHK6PnsroyFgPClT8CtZWDFFNMjKHqmIYZai9ALHZPW8S9_Sr4xCZpgjpgD5bG3XFgwll-v2zg8QoH_S-PCpYy4y0LATeK3zLZ_JPAdg79pDk8k5G4FV81csM-dREgyPCmOwaWjr8K1cRiPNyLYz4" alt="Ramas de olivo y sombras sobre pared blanca" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="9d3c944bac8f3377===../../images/explore_botanica.jpg">
+            </div>
+            <div class="p-3.5 flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Sombras de olivo</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">@valeriacruz</p>
+              </div>
+              <div class="flex items-center gap-1 text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">754</span>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-category="arquitectura" class="explore-item group rounded-lg bg-surface-container-lowest border border-outline-variant/40 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-state-change">
+            <div class="relative aspect-square bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBjUebNrLpkEtQyAGzrFWujltOthunN5c-CozZUigZix6rowAPZ_wnMsorR3FXDKOS3Jtr7T3GpS-7D7Prz6z_obn2X8Y9wQAtcLS5M8fdCrl-Nf3rymlP_U-CS8K3TwNBfl6LnVY6gNT6cZIkJUn54AJZyhw6JcKJBVLFFy8raDm5aFeFael0BAHYAh7C0dj_THgagomvIzjBESCcapN-Hq9S0HILzs0Px_C2YG-6I2CwPiW0CyZazElK" alt="Fachada minimalista de hormigón blanco" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="b57bdfdf2cd98093===../../images/post_arquitectura.jpg">
+            </div>
+            <div class="p-3.5 flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Líneas y hormigón</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">@mateovance</p>
+              </div>
+              <div class="flex items-center gap-1 text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">1,190</span>
+              </div>
+            </div>
+          </article>
+
+          <article data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" data-category="viajes" class="explore-item group rounded-lg bg-surface-container-lowest border border-outline-variant/40 shadow-sm overflow-hidden hover:shadow-md transition-shadow duration-state-change">
+            <div class="relative aspect-square bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCOTtyf5A19S2pHhiEnUxb-Mqf-_IW_uUIoAqslAcG3KJdWgU6A_SOUHzMoHavLvNhcMssmTo910ktI2mZjX4ag21jGYzY7F_Pw_f56yyB3VcnGETY7BJPC61dW7ePmJAIEBFzZqNaTq1tmW6uq9iOULOiG_QzDWGKlau5mR2JHS-pdGv6k3iG2A-txH_EuK1GiBk_BhVc_RQcnn0ZqoR_bZ93v6uXeHidKZGD6oEOcvXTXqv9M-fDE" alt="Cumbres alpinas al atardecer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter" data-stitch-original-src="a99a417850ed2152===../../images/explore_montana.jpg">
+            </div>
+            <div class="p-3.5 flex items-center justify-between gap-2">
+              <div class="min-w-0">
+                <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Hora dorada en los Alpes</h2>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">@sofiamendoza</p>
+              </div>
+              <div class="flex items-center gap-1 text-secondary shrink-0">
+                <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">1,680</span>
+              </div>
+            </div>
+          </article>
+
+        </section>
+      </main>
+    </div>
+
+    <!-- Navegación inferior móvil -->
+    <nav aria-label="Navegación móvil" class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-surface-container-lowest border-t border-outline-variant/40 flex items-center justify-around py-2 px-gutter-sm">
+      <a href="../inicio/Inicio.html" aria-label="Inicio" class="p-2 text-on-surface-variant"><span class="material-symbols-outlined text-[24px]">home</span></a>
+      <a href="../explorar/Explorar.html" aria-label="Explorar" class="p-2 text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">explore</span></a>
+      <a href="../crear-publicacion/CrearPublicacion.html" aria-label="Crear publicación" class="p-2 text-on-surface-variant"><span class="material-symbols-outlined text-[24px]">add_box</span></a>
+      <a href="../perfil/Perfil.html" aria-label="Mi perfil" class="p-2 text-on-surface-variant"><span class="material-symbols-outlined text-[24px]">person</span></a>
+      <a href="../configuracion/Configuracion.html" aria-label="Configuración" class="p-2 text-on-surface-variant"><span class="material-symbols-outlined text-[24px]">settings</span></a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      const chips = document.querySelectorAll('.filter-chip');
+      const items = document.querySelectorAll('.explore-item');
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          const cat = chip.getAttribute('data-cat');
+          chips.forEach(function (c) {
+            c.className = 'filter-chip px-3.5 py-1.5 rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface-variant hover:text-on-surface font-label text-label-md transition-colors duration-state-change';
+          });
+          chip.className = 'filter-chip px-3.5 py-1.5 rounded-full bg-primary text-on-primary font-label text-label-md transition-colors duration-state-change';
+          items.forEach(function (item) {
+            item.hidden = !(cat === 'todo' || item.getAttribute('data-category') === cat);
+          });
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

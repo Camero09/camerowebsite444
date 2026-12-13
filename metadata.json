@@ -1,0 +1,8 @@
+{
+  "name": "CAMERO",
+  "description": "Red social visual luminosa para conectar, compartir fotografías y descubrir talento creativo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

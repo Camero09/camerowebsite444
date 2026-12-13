@@ -1,0 +1,456 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio — CAMERO</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="806794bd0164d580===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#004AC6',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#2563EB',
+        'on-primary-container': '#EEEFFF',
+        'secondary': '#712AE2',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#8A4CFC',
+        'on-secondary-container': '#FFFBFF',
+        'tertiary': '#943700',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#BC4800',
+        'on-tertiary-container': '#FFEDE6',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-dim': '#CBDBF5',
+        'surface-bright': '#F8F9FF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'surface-container-highest': '#D3E4FE',
+        'on-surface': '#0B1C30',
+        'surface-variant': '#DFE1F4',
+        'on-surface-variant': '#434655',
+        'outline': '#737686',
+        'outline-variant': '#C3C6D7',
+        'inverse-surface': '#213145',
+        'inverse-on-surface': '#EAF1FF',
+        'inverse-primary': '#B4C5FF',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col md:flex-row">
+
+    <!-- Barra lateral izquierda -->
+    <aside class="hidden md:flex md:w-64 flex-col justify-between min-h-screen bg-surface-container-lowest border-r border-outline-variant/40 px-gutter-md py-gutter-lg sticky top-0 self-start shrink-0">
+      <div class="flex flex-col gap-gutter-xl">
+        <!-- Logotipo CAMERO -->
+        <a href="../inicio/Inicio.html" class="flex items-center gap-3 px-2">
+          <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center shadow-sm shrink-0">
+            <svg class="w-6 h-6 text-on-primary" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="3" y="6" width="22" height="16" rx="5" stroke="currentColor" stroke-width="2.2"></rect>
+              <circle cx="14" cy="14" r="4.5" stroke="currentColor" stroke-width="2.2"></circle>
+              <circle cx="20.5" cy="10" r="1.5" fill="currentColor"></circle>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="headline-sm" class="font-display text-headline-sm text-on-surface leading-none">CAMERO</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-secondary">Conecta. Comparte.</span>
+          </div>
+        </a>
+
+        <!-- Menú de navegación -->
+        <nav aria-label="Navegación principal" class="flex flex-col gap-1.5">
+          <a href="../inicio/Inicio.html" aria-current="page" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md bg-surface-container-low text-primary font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+            <span data-design-text-token="label-lg">Inicio</span>
+          </a>
+          <a href="../explorar/Explorar.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">explore</span>
+            <span data-design-text-token="label-lg">Explorar</span>
+          </a>
+          <a href="../crear-publicacion/CrearPublicacion.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">add_box</span>
+            <span data-design-text-token="label-lg">Crear publicación</span>
+          </a>
+          <a href="../perfil/Perfil.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">person</span>
+            <span data-design-text-token="label-lg">Mi perfil</span>
+          </a>
+          <a href="../configuracion/Configuracion.html" class="flex items-center gap-3 px-3.5 py-2.5 rounded-md text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface font-label text-label-lg transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">settings</span>
+            <span data-design-text-token="label-lg">Configuración</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Perfil activo -->
+      <a href="../perfil/Perfil.html" class="flex items-center gap-3 p-2.5 rounded-lg hover:bg-surface-container-low transition-colors duration-state-change">
+        <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-secondary/30 shrink-0">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrAVdly-BMtenXNJNV0bWlxqr93TW69Ew9H_gsc4In41e8c09w6jD2CsgR9tKm0bU6cPKSypBUo9yP59FCXAhD4I986leGz4XkRMpCwKRgtAmUmXmKCCOZWMacbiLFa_vrsKF2v7QkOUWtR_lgldgSM7iA8GRzybh5aAbUOjOl3gmzUwt--C50j74GegSdv7KVyizphaxKxcMMkBCdSxQMPADDETRVkL7Rjd1X2ylIEdgb6DznbU" alt="Sofía Mendoza" class="w-full h-full object-cover" data-stitch-original-src="e9961dbf20b84afe===../../images/avatar_sofia.jpg">
+        </div>
+        <div class="min-w-0">
+          <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Sofía Mendoza</p>
+          <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface-variant truncate">@sofiamendoza</p>
+        </div>
+      </a>
+    </aside>
+
+    <!-- Contenedor principal -->
+    <div class="flex-1 flex flex-col min-w-0 pb-20 md:pb-0">
+      <!-- Barra superior de búsqueda -->
+      <header class="sticky top-0 z-20 bg-surface-container-lowest border-b border-outline-variant/40 px-gutter-md sm:px-gutter-lg py-3 flex items-center justify-between gap-4">
+        <a href="../inicio/Inicio.html" class="md:hidden flex items-center gap-2 shrink-0">
+          <div class="w-8 h-8 rounded-md bg-primary flex items-center justify-center">
+            <svg class="w-5 h-5 text-on-primary" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="3" y="6" width="22" height="16" rx="5" stroke="currentColor" stroke-width="2.2"></rect>
+              <circle cx="14" cy="14" r="4.5" stroke="currentColor" stroke-width="2.2"></circle>
+            </svg>
+          </div>
+          <span data-design-text-token="title-lg" class="font-display text-title-lg text-on-surface">CAMERO</span>
+        </a>
+
+        <label data-component-id="input-field-search" data-component-type="input-field" data-component-variant="search" class="flex-1 max-w-md">
+          <span data-design-text-token="label-md" class="sr-only font-label text-label-md">Buscar en CAMERO</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+            <input type="search" placeholder="Buscar personas, etiquetas o lugares..." class="w-full rounded-full border border-outline-variant bg-surface-container-low pl-10 pr-4 py-2 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:bg-surface-container-lowest focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors duration-state-change">
+          </div>
+        </label>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <a href="../crear-publicacion/CrearPublicacion.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-md bg-primary text-on-primary font-label text-label-md shadow-sm hover:bg-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+            <span data-design-text-token="label-md">Nueva publicación</span>
+          </a>
+        </div>
+      </header>
+
+      <!-- Área de feed + panel lateral de sugerencias -->
+      <main class="flex-1 w-full max-w-5xl mx-auto px-gutter-md sm:px-gutter-lg py-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+
+        <!-- Feed central de publicaciones -->
+        <section aria-label="Feed de publicaciones" class="lg:col-span-8 flex flex-col gap-gutter-lg max-w-xl w-full mx-auto">
+
+          <!-- Publicación 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container-lowest border border-outline-variant/40 shadow-sm overflow-hidden">
+            <header class="flex items-center justify-between px-4 py-3">
+              <div class="flex items-center gap-3">
+                <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-secondary/30 shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCI_qYtHajIdG2Yl6C2jEKs2l-rTNmX8XLkwlt_d2Ug9qNBDhDHAZMCOOzVNiAepXNWY3qusAGGa2QDBEmzskl_pjt-uC7K5WDOnZcaIhFSQJbTbkTaQQVVRxutrK9ylFoe1a6JxFe-F7AKEYqyIGaj2vOYKzktjySYYIqU_Mtc-Z_yOP_fc_qLGHBOuc_FZ2ydKlXV1HCglwv0IEwNdT4I-J_0w1cvDvEC5SYmXel_n_tIL8RX" alt="Mateo Vance" class="w-full h-full object-cover" data-stitch-original-src="ffa10b5ab618adfb===../../images/avatar_mateo.jpg">
+                </div>
+                <div>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Mateo Vance</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Hace 2 h · Madrid</p>
+                </div>
+              </div>
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Opciones de publicación" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">more_horiz</span>
+              </button>
+            </header>
+
+            <div class="w-full aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDBjUebNrLpkEtQyAGzrFWujltOthunN5c-CozZUigZix6rowAPZ_wnMsorR3FXDKOS3Jtr7T3GpS-7D7Prz6z_obn2X8Y9wQAtcLS5M8fdCrl-Nf3rymlP_U-CS8K3TwNBfl6LnVY6gNT6cZIkJUn54AJZyhw6JcKJBVLFFy8raDm5aFeFael0BAHYAh7C0dj_THgagomvIzjBESCcapN-Hq9S0HILzs0Px_C2YG-6I2CwPiW0CyZazElK" alt="Fachada arquitectónica blanca bajo cielo azul eléctrico" class="w-full h-full object-cover" data-stitch-original-src="b57bdfdf2cd98093===../../images/post_arquitectura.jpg">
+            </div>
+
+            <div class="p-4 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <button type="button" class="like-btn inline-flex items-center gap-1.5 text-on-surface-variant hover:text-secondary transition-colors duration-state-change" data-likes="284" aria-pressed="false">
+                    <span class="material-symbols-outlined text-[22px] like-icon" aria-hidden="true">favorite</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums like-count">284</span>
+                  </button>
+                  <button type="button" class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat_bubble</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">18</span>
+                  </button>
+                  <button type="button" aria-label="Compartir" class="inline-flex items-center text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">share</span>
+                  </button>
+                </div>
+                <button type="button" aria-label="Guardar publicación" class="bookmark-btn inline-flex items-center text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bookmark</span>
+                </button>
+              </div>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                <span class="font-semibold">Mateo Vance</span> Geometría pura esta mañana frente al museo. Me encanta cómo el azul del cielo contrasta con el hormigón blanco.
+              </p>
+
+              <div class="flex flex-col gap-1.5 pt-2 border-t border-outline-variant/30 comments-list">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  <span class="font-semibold text-on-surface">valeriacruz</span> Qué encuadre tan limpio, Mateo.
+                </p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  <span class="font-semibold text-on-surface">diegonavarro</span> Esa luz de las 9 de la mañana no falla.
+                </p>
+              </div>
+
+              <form class="comment-form flex items-center gap-2 pt-1">
+                <input type="text" placeholder="Añade un comentario..." class="flex-1 rounded-full border border-outline-variant/60 bg-surface-container-low px-3.5 py-1.5 font-body text-body-sm text-on-surface placeholder:text-on-surface-variant focus:bg-surface-container-lowest focus:border-primary focus-visible:ring-2 focus-visible:ring-primary outline-none">
+                <button type="submit" class="px-3 py-1.5 rounded-full text-primary font-label text-label-md hover:bg-surface-container-low transition-colors duration-state-change">Enviar</button>
+              </form>
+            </div>
+          </article>
+
+          <!-- Publicación 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-lg bg-surface-container-lowest border border-outline-variant/40 shadow-sm overflow-hidden">
+            <header class="flex items-center justify-between px-4 py-3">
+              <div class="flex items-center gap-3">
+                <div data-component-id="avatar-image" data-component-type="avatar" data-component-variant="image" class="w-10 h-10 rounded-full overflow-hidden ring-2 ring-secondary/30 shrink-0">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBVI19wvUIeaLhLosK51EJxndFgemjXbPmfkE7kUL3Ry2X6soLQFX-lCBzBQ8EVUmAbhj5y68biE7_cZl8sd4Rtx4bl3t-NdzRD3esyoyTAYIogy2CsNOAqt0oVVzM37V9xa0Wz6tso1fx7trmIL3Wox8NNZy0qHgE05bqUjb6EmAtpoHDOkCJt0ymGIgZ_Zeo1MOnxX4qhg3HyjfBisbLsnJDSoT0mCXGpw8oynGNodJC__BQ-qSeZ" alt="Valeria Cruz" class="w-full h-full object-cover" data-stitch-original-src="d9b551ff4b1c1867===../../images/avatar_valeria.jpg">
+                </div>
+                <div>
+                  <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Valeria Cruz</h2>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Hace 5 h · Barcelona</p>
+                </div>
+              </div>
+              <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Opciones de publicación" class="inline-flex items-center justify-center w-9 h-9 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">more_horiz</span>
+              </button>
+            </header>
+
+            <div class="w-full aspect-[4/3] bg-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB3VwfsLYl5msOPZ5uZofcyL9CBHo3Py9dj-6EBLFqFiIGEk0_L3a39Nlo-w9qhtXmJ6-MmpzMLL2GzgcmGvbzoXjdEiK2L5ZxPfDE3pcx7uwu8T102J7V2HjblkGKC0cNdCbbIlLmRUaG5NCBuyBYZi872dKAUr0Rm_eBju90hX7M9hcY9y-9Y3g31x5-JnNdEB3Apnf3RCzc_B2xDYD5_csTgVleIIsf1-sJ-E3CK_m8" alt="Café con arte latte y libreta de bocetos" class="w-full h-full object-cover" data-stitch-original-src="016340e28ccacdc9===../../images/post_cafe.jpg">
+            </div>
+
+            <div class="p-4 flex flex-col gap-3">
+              <div class="flex items-center justify-between">
+                <div class="flex items-center gap-3">
+                  <button type="button" class="like-btn inline-flex items-center gap-1.5 text-secondary transition-colors duration-state-change" data-likes="419" aria-pressed="true">
+                    <span class="material-symbols-outlined text-[22px] like-icon" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums like-count">419</span>
+                  </button>
+                  <button type="button" class="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">chat_bubble</span>
+                    <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">24</span>
+                  </button>
+                  <button type="button" aria-label="Compartir" class="inline-flex items-center text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[22px]" aria-hidden="true">share</span>
+                  </button>
+                </div>
+                <button type="button" aria-label="Guardar publicación" class="bookmark-btn inline-flex items-center text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[22px]" aria-hidden="true">bookmark</span>
+                </button>
+              </div>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface text-pretty">
+                <span class="font-semibold">Valeria Cruz</span> Pausa de media mañana para bocetar la nueva colección de identidad visual. Nada supera un buen café al sol.
+              </p>
+
+              <div class="flex flex-col gap-1.5 pt-2 border-t border-outline-variant/30 comments-list">
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  <span class="font-semibold text-on-surface">elenamorales</span> ¡Queremos ver esos bocetos pronto!
+                </p>
+              </div>
+
+              <form class="comment-form flex items-center gap-2 pt-1">
+                <input type="text" placeholder="Añade un comentario..." class="flex-1 rounded-full border border-outline-variant/60 bg-surface-container-low px-3.5 py-1.5 font-body text-body-sm text-on-surface placeholder:text-on-surface-variant focus:bg-surface-container-lowest focus:border-primary focus-visible:ring-2 focus-visible:ring-primary outline-none">
+                <button type="submit" class="px-3 py-1.5 rounded-full text-primary font-label text-label-md hover:bg-surface-container-low transition-colors duration-state-change">Enviar</button>
+              </form>
+            </div>
+          </article>
+
+        </section>
+
+        <!-- Panel lateral derecho: Sugerencias de usuarios -->
+        <aside aria-label="Sugerencias de usuarios" class="lg:col-span-4 flex flex-col gap-gutter-md sticky top-20">
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-lg bg-surface-container-lowest border border-outline-variant/40 shadow-sm p-5 flex flex-col gap-4">
+            <header class="flex items-center justify-between">
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sugerencias para ti</h2>
+              <a href="../explorar/Explorar.html" data-design-text-token="label-md" class="font-label text-label-md text-primary hover:underline">Ver todo</a>
+            </header>
+
+            <div class="flex flex-col gap-3.5">
+              <!-- Sugerencia 1 -->
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-10 h-10 rounded-full overflow-hidden shrink-0 bg-surface-container-low">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1qxMznQnk6W5DoepvzZXOJMO1ixUuFp1kcQPtVzHjq88yKB0uyH_kt0TFDQeo7oN8YpUlLierTrMHmKEbecY9X12P3-C367PrcZINwx-UD42bye2xWcpieIo9sro7-7bFSr02TvzlDV5_EaxhtJ71JN-JXx2DAl-_xOFL9YG0vFt9EzsO5MwqGJNs51J1gckocp7g6sq8TrLzeY2YX-ZaqvApVAVC5m-5QYH4079gbUpP15o" alt="Diego Navarro" class="w-full h-full object-cover" data-stitch-original-src="519d935be2e176b6===../../images/avatar_diego.jpg">
+                  </div>
+                  <div class="min-w-0">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Diego Navarro</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">@diegonavarro · Fotógrafo</p>
+                  </div>
+                </div>
+                <button type="button" class="follow-btn px-3.5 py-1.5 rounded-md bg-secondary text-on-secondary font-label text-label-md hover:bg-secondary-container transition-colors duration-state-change shrink-0">Seguir</button>
+              </div>
+
+              <!-- Sugerencia 2 -->
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-10 h-10 rounded-full overflow-hidden shrink-0 bg-surface-container-low">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrDstZCjbFJwO3IYiLkDENgeWwqD91QjmBijs5wBjLo0HJAD2h-oCvV9M-VrqtVQa9Cz-7GmXv9wUfbVFmGmS1TAZ6MiKIiKFKDJ_wf7yMQOqJt9gT_G221Vm5z06iXPuQj0-1RtZol3d4ispfwYkAdmzWQWxJq0H9XregCFuV0ZqAPkRqyMur8p8ZyDm1wxvjt9Bg-LcW5Y57d4Olr9iYZSFEDTm9B4aKYUdDm5lWXSaZ9TxXUc" alt="Elena Morales" class="w-full h-full object-cover" data-stitch-original-src="60b1d21b4b615aca===../../images/avatar_elena.jpg">
+                  </div>
+                  <div class="min-w-0">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Elena Morales</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">@elenamorales · Cerámica</p>
+                  </div>
+                </div>
+                <button type="button" class="follow-btn px-3.5 py-1.5 rounded-md bg-secondary text-on-secondary font-label text-label-md hover:bg-secondary-container transition-colors duration-state-change shrink-0">Seguir</button>
+              </div>
+
+              <!-- Sugerencia 3 -->
+              <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <div class="w-10 h-10 rounded-full overflow-hidden shrink-0 bg-surface-container-low">
+                    <img src="https://lh3.googleusercontent.com/aida/ALJJyrCI_qYtHajIdG2Yl6C2jEKs2l-rTNmX8XLkwlt_d2Ug9qNBDhDHAZMCOOzVNiAepXNWY3qusAGGa2QDBEmzskl_pjt-uC7K5WDOnZcaIhFSQJbTbkTaQQVVRxutrK9ylFoe1a6JxFe-F7AKEYqyIGaj2vOYKzktjySYYIqU_Mtc-Z_yOP_fc_qLGHBOuc_FZ2ydKlXV1HCglwv0IEwNdT4I-J_0w1cvDvEC5SYmXel_n_tIL8RX" alt="Mateo Vance" class="w-full h-full object-cover" data-stitch-original-src="ffa10b5ab618adfb===../../images/avatar_mateo.jpg">
+                  </div>
+                  <div class="min-w-0">
+                    <p data-design-text-token="title-md" class="font-title text-title-md text-on-surface truncate">Mateo Vance</p>
+                    <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant truncate">@mateovance · Arquitectura</p>
+                  </div>
+                </div>
+                <button type="button" class="follow-btn px-3.5 py-1.5 rounded-md bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-md hover:bg-surface-container transition-colors duration-state-change shrink-0">Siguiendo</button>
+              </div>
+            </div>
+          </article>
+
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant px-1">
+            CAMERO · Conecta. Comparte. Descubre. © 2026
+          </p>
+        </aside>
+      </main>
+    </div>
+
+    <!-- Navegación inferior móvil -->
+    <nav aria-label="Navegación móvil" class="md:hidden fixed bottom-0 inset-x-0 z-30 bg-surface-container-lowest border-t border-outline-variant/40 flex items-center justify-around py-2 px-gutter-sm">
+      <a href="../inicio/Inicio.html" aria-label="Inicio" class="p-2 text-primary"><span class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">home</span></a>
+      <a href="../explorar/Explorar.html" aria-label="Explorar" class="p-2 text-on-surface-variant"><span class="material-symbols-outlined text-[24px]">explore</span></a>
+      <a href="../crear-publicacion/CrearPublicacion.html" aria-label="Crear publicación" class="p-2 text-on-surface-variant"><span class="material-symbols-outlined text-[24px]">add_box</span></a>
+      <a href="../perfil/Perfil.html" aria-label="Mi perfil" class="p-2 text-on-surface-variant"><span class="material-symbols-outlined text-[24px]">person</span></a>
+      <a href="../configuracion/Configuracion.html" aria-label="Configuración" class="p-2 text-on-surface-variant"><span class="material-symbols-outlined text-[24px]">settings</span></a>
+    </nav>
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.like-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const pressed = btn.getAttribute('aria-pressed') === 'true';
+          const countEl = btn.querySelector('.like-count');
+          const icon = btn.querySelector('.like-icon');
+          let count = parseInt(countEl.textContent, 10) || 0;
+          if (pressed) {
+            btn.setAttribute('aria-pressed', 'false');
+            btn.classList.remove('text-secondary');
+            btn.classList.add('text-on-surface-variant');
+            if (icon) icon.style.fontVariationSettings = "'FILL' 0";
+            countEl.textContent = String(Math.max(0, count - 1));
+          } else {
+            btn.setAttribute('aria-pressed', 'true');
+            btn.classList.add('text-secondary');
+            btn.classList.remove('text-on-surface-variant');
+            if (icon) icon.style.fontVariationSettings = "'FILL' 1";
+            countEl.textContent = String(count + 1);
+          }
+        });
+      });
+
+      document.querySelectorAll('.follow-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const isFollowing = btn.textContent.trim() === 'Siguiendo';
+          if (isFollowing) {
+            btn.textContent = 'Seguir';
+            btn.className = 'follow-btn px-3.5 py-1.5 rounded-md bg-secondary text-on-secondary font-label text-label-md hover:bg-secondary-container transition-colors duration-state-change shrink-0';
+          } else {
+            btn.textContent = 'Siguiendo';
+            btn.className = 'follow-btn px-3.5 py-1.5 rounded-md bg-surface-container-low text-on-surface border border-outline-variant font-label text-label-md hover:bg-surface-container transition-colors duration-state-change shrink-0';
+          }
+        });
+      });
+
+      document.querySelectorAll('.comment-form').forEach(function (form) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          const input = form.querySelector('input');
+          const list = form.parentElement.querySelector('.comments-list');
+          if (!input || !list || !input.value.trim()) return;
+          const p = document.createElement('p');
+          p.setAttribute('data-design-text-token', 'body-sm');
+          p.className = 'font-body text-body-sm text-on-surface-variant';
+          p.innerHTML = '<span class="font-semibold text-on-surface">sofiamendoza</span> ' + input.value.replace(/</g, '&lt;');
+          list.appendChild(p);
+          input.value = '';
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

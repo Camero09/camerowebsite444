@@ -1,0 +1,243 @@
+<!DOCTYPE html><html lang="es"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro — CAMERO</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="806794bd0164d580===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#004AC6',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#2563EB',
+        'on-primary-container': '#EEEFFF',
+        'secondary': '#712AE2',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#8A4CFC',
+        'on-secondary-container': '#FFFBFF',
+        'tertiary': '#943700',
+        'on-tertiary': '#FFFFFF',
+        'tertiary-container': '#BC4800',
+        'on-tertiary-container': '#FFEDE6',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F8F9FF',
+        'on-background': '#0B1C30',
+        'surface': '#F8F9FF',
+        'surface-dim': '#CBDBF5',
+        'surface-bright': '#F8F9FF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#EFF4FF',
+        'surface-container': '#E5EEFF',
+        'surface-container-high': '#DCE9FF',
+        'surface-container-highest': '#D3E4FE',
+        'on-surface': '#0B1C30',
+        'surface-variant': '#DFE1F4',
+        'on-surface-variant': '#434655',
+        'outline': '#737686',
+        'outline-variant': '#C3C6D7',
+        'inverse-surface': '#213145',
+        'inverse-on-surface': '#EAF1FF',
+        'inverse-primary': '#B4C5FF',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Display"', 'sans-serif'],
+        'headline': ['"Red Hat Display"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@600;700&amp;family=Commissioner:wght@400;500;600&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <main class="min-h-screen flex flex-col items-center justify-center p-gutter-md sm:p-gutter-lg lg:p-section">
+    <div class="w-full max-w-lg flex flex-col items-center gap-gutter-lg">
+
+      <!-- Cabecera de marca -->
+      <div class="flex flex-col items-center text-center gap-2">
+        <div class="flex items-center gap-2.5">
+          <div class="w-10 h-10 rounded-lg bg-primary flex items-center justify-center shadow-sm">
+            <svg class="w-6 h-6 text-on-primary" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <rect x="3" y="6" width="22" height="16" rx="5" stroke="currentColor" stroke-width="2.2"></rect>
+              <circle cx="14" cy="14" r="4.5" stroke="currentColor" stroke-width="2.2"></circle>
+              <circle cx="20.5" cy="10" r="1.5" fill="currentColor"></circle>
+            </svg>
+          </div>
+          <span data-design-text-token="headline-lg" class="font-display text-headline-lg-mobile md:text-headline-lg text-on-surface tracking-tight">CAMERO</span>
+        </div>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Conecta. Comparte. Descubre.</p>
+      </div>
+
+      <!-- Tarjeta de registro -->
+      <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="w-full rounded-lg bg-surface-container-lowest border border-outline-variant/40 shadow-md p-gutter-lg sm:p-gutter-xl flex flex-col gap-gutter-lg">
+        <header class="flex flex-col gap-1">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Crear tu cuenta</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+            Únete a la comunidad visual de CAMERO en menos de un minuto.
+          </p>
+        </header>
+
+        <form id="register-form" action="../inicio/Inicio.html" method="get" class="flex flex-col gap-gutter-md">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <!-- Nombre completo -->
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5 w-full">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nombre completo</span>
+              <input type="text" name="fullname" required placeholder="Ej. Sofía Mendoza" class="w-full rounded-md border border-outline-variant bg-surface-container-lowest px-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors duration-state-change">
+            </label>
+
+            <!-- Nombre de usuario -->
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5 w-full">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nombre de usuario</span>
+              <div class="relative flex items-center">
+                <span class="font-mono text-mono-sm text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">@</span>
+                <input type="text" name="username" required placeholder="sofiamendoza" class="w-full rounded-md border border-outline-variant bg-surface-container-lowest pl-8 pr-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors duration-state-change">
+              </div>
+            </label>
+          </div>
+
+          <!-- Correo electrónico -->
+          <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5 w-full">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Correo electrónico</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">mail</span>
+              <input type="email" name="email" required inputmode="email" placeholder="nombre@correo.com" class="w-full rounded-md border border-outline-variant bg-surface-container-lowest pl-10 pr-3.5 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors duration-state-change">
+            </div>
+          </label>
+
+          <!-- Contraseña -->
+          <label data-component-id="input-field-password" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-1.5 w-full">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Contraseña</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">lock</span>
+              <input id="reg-password" type="password" name="password" required minlength="8" autocomplete="new-password" placeholder="Mínimo 8 caracteres" class="w-full rounded-md border border-outline-variant bg-surface-container-lowest pl-10 pr-11 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors duration-state-change">
+              <button type="button" data-toggle-target="reg-password" aria-label="Mostrar u ocultar contraseña" class="toggle-pwd-btn absolute right-2.5 inline-flex items-center justify-center w-8 h-8 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+          </label>
+
+          <!-- Confirmar contraseña -->
+          <label data-component-id="input-field-password" data-component-type="input-field" data-component-variant="password" class="flex flex-col gap-1.5 w-full">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Confirmar contraseña</span>
+            <div class="relative flex items-center">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">verified_user</span>
+              <input id="reg-password-confirm" type="password" name="password_confirm" required minlength="8" autocomplete="new-password" placeholder="Repite tu contraseña" class="w-full rounded-md border border-outline-variant bg-surface-container-lowest pl-10 pr-11 py-2.5 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors duration-state-change">
+              <button type="button" data-toggle-target="reg-password-confirm" aria-label="Mostrar u ocultar confirmación" class="toggle-pwd-btn absolute right-2.5 inline-flex items-center justify-center w-8 h-8 rounded-full text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[20px]" aria-hidden="true">visibility</span>
+              </button>
+            </div>
+            <span id="pwd-match-msg" data-design-text-token="body-sm" class="font-body text-body-sm text-error" hidden>Las contraseñas no coinciden.</span>
+          </label>
+
+          <!-- Botón crear cuenta -->
+          <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="mt-2 w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-md bg-primary text-on-primary font-label text-label-lg shadow-sm hover:bg-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary active:scale-[0.99] transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Crear cuenta</span>
+          </button>
+        </form>
+
+        <div class="pt-4 border-t border-outline-variant/40 flex flex-wrap items-center justify-center gap-1.5 text-center">
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">¿Ya tienes una cuenta?</span>
+          <a href="../login/Login.html" data-design-text-token="label-lg" class="font-label text-label-lg text-secondary hover:text-secondary-container transition-colors duration-state-change">Inicia sesión</a>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      document.querySelectorAll('.toggle-pwd-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const target = document.getElementById(btn.getAttribute('data-toggle-target'));
+          if (!target) return;
+          const isHidden = target.type === 'password';
+          target.type = isHidden ? 'text' : 'password';
+          const icon = btn.querySelector('.material-symbols-outlined');
+          if (icon) icon.textContent = isHidden ? 'visibility_off' : 'visibility';
+        });
+      });
+
+      const form = document.getElementById('register-form');
+      const p1 = document.getElementById('reg-password');
+      const p2 = document.getElementById('reg-password-confirm');
+      const msg = document.getElementById('pwd-match-msg');
+      if (form && p1 && p2 && msg) {
+        form.addEventListener('submit', function (e) {
+          if (p1.value !== p2.value) {
+            e.preventDefault();
+            msg.hidden = false;
+            p2.setAttribute('aria-invalid', 'true');
+          } else {
+            msg.hidden = true;
+            p2.removeAttribute('aria-invalid');
+          }
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>
